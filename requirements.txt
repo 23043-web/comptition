@@ -1,0 +1,8 @@
+# RCPSP Competition Solver
+# =======================
+# Python 3.10+ required
+# Optional: ortools for enhanced CP-SAT solving
+
+# No external dependencies required for GANS (pure Python 3)
+# Optional enhanced solver:
+ortools>=9.7
